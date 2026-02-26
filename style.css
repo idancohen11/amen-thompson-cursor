@@ -1,0 +1,163 @@
+/* Mobile first — Amen Thompson one-pager */
+:root {
+    --bg: #0d0d0d;
+    --text: #f5f5f5;
+    --accent: #c4a35a;
+    --muted: #888;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 18px;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+.page {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 1.25rem 1rem 3rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 2rem 0 2.5rem;
+}
+
+.tagline {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    margin: 0 0 0.5rem;
+}
+
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3.5rem, 18vw, 7rem);
+    line-height: 0.95;
+    margin: 0;
+    color: var(--text);
+    letter-spacing: 0.02em;
+}
+
+.sub {
+    font-size: 1rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0.75rem 0 0;
+}
+
+.blurb {
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.blurb p {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.blurb strong {
+    color: var(--accent);
+}
+
+.facts {
+    padding: 1.5rem 0;
+}
+
+.facts h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.75rem;
+    letter-spacing: 0.05em;
+    margin: 0 0 1rem;
+    color: var(--accent);
+}
+
+.facts ul {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.facts li {
+    margin-bottom: 0.75rem;
+}
+
+.facts li:last-child {
+    margin-bottom: 0;
+}
+
+.facts em {
+    color: var(--accent);
+    font-style: normal;
+    font-weight: 700;
+}
+
+.cta {
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.cta p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.signoff {
+    margin-top: 1rem !important;
+    font-style: italic;
+}
+
+footer {
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+/* Slightly larger tap targets and spacing on bigger phones */
+@media (min-width: 380px) {
+    .page {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+}
+
+@media (min-width: 600px) {
+    html {
+        font-size: 20px;
+    }
+
+    .page {
+        padding: 2rem 1.5rem 4rem;
+    }
+
+    .hero {
+        padding: 3rem 0 3rem;
+    }
+
+    .blurb,
+    .facts,
+    .cta {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
